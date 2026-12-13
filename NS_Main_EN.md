@@ -80,6 +80,10 @@ The creative branch of NESTIMS.
 
 It features visual experiments, brand artwork reimagined in fictional universes, emblems, and other graphic design projects.
 
+### 9. NebulaStack-Social
+
+Digital accessibility and technologies for assisting people with disabilities.
+
 ## Principles
 
 **Hands-on Learning.** Learn technologies through personal projects and experimentation.
