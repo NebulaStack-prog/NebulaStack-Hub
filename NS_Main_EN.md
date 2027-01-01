@@ -38,7 +38,7 @@ It contains core documentation, the project's history, development plans, and in
 
 ### 2. NebulaStack-Infotech
 
-Software development and artificial intelligence.
+Software development, artificial intelligence and simulation engines such as Genesis.
 
 This area includes:
 
@@ -62,7 +62,7 @@ This area contains games, prototypes, and experiments with gameplay mechanics.
 
 ### 5. NebulaStack-Labs
 
-Experimental projects, new ideas, and prototypes in the early stages of development.
+Physics experiments, natural phenomena and interdisciplinary research.
 
 ### 6. NebulaStack-Explore
 
@@ -82,7 +82,7 @@ It features visual experiments, brand artwork reimagined in fictional universes,
 
 ### 9. NebulaStack-Social
 
-Digital accessibility and technologies for assisting people with disabilities.
+Accessible education and simulations of social interaction, including ClassMind and Arena.
 
 ## Principles
 
